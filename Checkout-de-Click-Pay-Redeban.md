@@ -67,7 +67,7 @@ aplicación de una sola página, llame la función `close()` en el controlador.
               "transaction":{  
                   "status":"success", // Estado de la transacción
                   "id":"CB-81011", // Id de la transacción de lado de la pasarela
-                  "status_detail":3 // Para más detalles de los detalles de estado: https://developers.redeban.com.co/api/#detalle-de-los-estados
+                  "status_detail":3 // Para más detalles de los detalles de estado: https://developers.redeban.com/api/#detalle-de-los-estados
               }
             }
           */
@@ -137,7 +137,7 @@ En caso de error, esta será la respuesta.
 | reference | sí        | Reference transaction. Se obtiene esta referencia al llamar al servicio init transaction.|
 
 ### Generar Referencia
-Antes de invocar el checkout, se debe generar una referencia con los datos del pago, ver https://developers.redeban.com.co/api/#metodos-de-pago-tarjetas-inicializar-una-referencia
+Antes de invocar el checkout, se debe generar una referencia con los datos del pago, ver https://developers.redeban.com/api/#metodos-de-pago-tarjetas-inicializar-una-referencia
 
 
 ## Requisitos HTTPS
@@ -153,7 +153,6 @@ Checkout se esfuerza por admitir todas las versiones recientes de los principale
 
 ## Evitar que se bloquee Checkout
 
-Puede evitar que se bloquee la ventana emergente de Checkout llamando a `paymentCheckout.open` cuando el usuario hace clic en un elemento de
- la página. No llames a `paymentCheckout.open` dentro de un callback. Este diseño indica al navegador que el usuario está solicitando 
+Puede evitar que se bloquee la ventana emergente de Checkout llamando a `paymentCheckout.open` cuando el usuario hace clic en un elemento de la página. No llames a `paymentCheckout.open` dentro de un callback. Este diseño indica al navegador que el usuario está solicitando 
  explícitamente la ventana emergente. De lo contrario, los dispositivos móviles y algunas versiones de Internet Explorer bloquearán la 
  ventana emergente y evitarán que el uso adecuado por el cliente.
